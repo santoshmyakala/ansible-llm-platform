@@ -7,7 +7,7 @@ license = "MIT"
 dependencies = [
   "fastapi==0.165.0",
   "uvicorn==0.54.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "prometheus-client==0.26.0",
   "pyyaml==6.0.3",
 ]
